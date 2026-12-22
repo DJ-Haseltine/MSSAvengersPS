@@ -16,5 +16,5 @@ $ComputerReport = [PSCustomObject]@{
     ProcName = $proc.Name
     ProcCoreCount = "$($proc.NumberOfCores) Core(s)"
 }
-
+$ComputerReport
 
